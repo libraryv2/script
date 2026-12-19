@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://cdn.sourceb.in/bins/Pu11KASoJM/0"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/swiftshix2/mm2/refs/heads/main/Lua"))()
